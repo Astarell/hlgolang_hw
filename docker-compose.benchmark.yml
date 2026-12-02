@@ -1,0 +1,5 @@
+services:
+  app:
+    environment:
+      RATE_LIMIT: "1000000"
+      RATE_BURST: "100"
